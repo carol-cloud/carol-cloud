@@ -3,7 +3,7 @@
 
 - 👩🏻‍💻 My last experience of work is frontend development
 - 👩‍🎓 I'm graduated in analysis and systems development at College Impacta 
-- 🤔 I’m looking for help with Typescript
+- 🤔 I’m looking for help with Software Enginner
 - 💁 Pronouns: she,her
 - 👩🏻‍🏫 Fun fact: before studying development, I studied physics!
 
